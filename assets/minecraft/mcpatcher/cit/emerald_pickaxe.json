@@ -1,7 +1,7 @@
 {
 	"parent": "builtin/generated",
 	"textures": {
-		"layer0": "optifine/cit/emerald_pickaxe"
+		"0": "mcpatcher/cit/emerald_pickaxe"
 	},
 	"display": {
 		"thirdperson_righthand": {

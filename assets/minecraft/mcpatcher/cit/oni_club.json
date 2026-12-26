@@ -1,0 +1,45 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "mcpatcher/cit/oni_club"
+	},
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, -90, 73],
+			"translation": [0, 2.5, 15.5],
+			"scale": [2, 2, 0.85]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [3, 90, -20],
+			"translation": [0, -9.75, 16.5],
+			"scale": [2, 2, 0.85]
+		},
+		"firstperson_righthand": {
+			"rotation": [-20, -102, 55],
+			"translation": [0.25, 1, 10],
+			"scale": [2, 2, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-20, -95, -121],
+			"translation": [0.63, 6.95, -13],
+			"scale": [2, 2, 0.68]
+		},
+		"ground": {
+			"rotation": [0, 0, 90],
+			"translation": [9.75, 4.75, 0],
+			"scale": [1.6, 1.6, 1]
+		},
+		"gui": {
+			"rotation": [0, 0, 44],
+			"translation": [9, -6.75, 0],
+			"scale": [1.7, 1.7, 1.29]
+		},
+		"fixed": {
+			"rotation": [0, 180, 44],
+			"translation": [-10.5, -7.75, 0],
+			"scale": [2, 2, 1.54]
+		}
+	}
+}
