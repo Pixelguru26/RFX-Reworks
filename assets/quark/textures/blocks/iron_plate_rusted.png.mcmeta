@@ -1,7 +1,7 @@
 {
     "ctm":{
         "ctm_version": 1,
-        "type":"CTM",
+        "type":"ctm_compact",
         "textures":[
             "quark:blocks/iron_plate_rusted-ctm"
         ]

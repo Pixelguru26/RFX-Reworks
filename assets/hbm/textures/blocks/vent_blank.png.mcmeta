@@ -3,7 +3,7 @@
 		"ctm_version": 1,
 		"type": "CTM",
 		"textures": [
-			"hbm:blocks/vent_blank_ctm"
+			"hbm:block/vent_blank_ctm"
 		]
 	}
 }

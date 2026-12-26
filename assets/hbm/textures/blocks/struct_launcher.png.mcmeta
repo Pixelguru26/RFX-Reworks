@@ -3,7 +3,7 @@
 		"ctm_version": 1,
 		"type": "CTM",
 		"textures": [
-			"hbm:blocks/struct_launcher_ctm"
+			"hbm:block/struct_launcher_ctm"
 		]
 	}
 }

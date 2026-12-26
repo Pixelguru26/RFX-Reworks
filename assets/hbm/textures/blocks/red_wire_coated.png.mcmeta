@@ -1,9 +1,9 @@
 {
-    "ctm":{
-        "ctm_version": 1,
-        "type":"CTM",
-        "textures":[
-            "hbm:blocks/red_wire_coated-ctm"
-        ]
-    }
+	"ctm": {
+		"ctm_version": 1,
+		"type": "CTM",
+		"textures": [
+			"hbm:blocks/ct/red_wire_coated_ct"
+		]
+	}
 }

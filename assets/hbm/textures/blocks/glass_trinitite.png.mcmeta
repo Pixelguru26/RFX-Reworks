@@ -3,7 +3,7 @@
 		"ctm_version": 1,
 		"type": "CTM",
 		"textures": [
-			"hbm:blocks/glass_trinitite_ctm"
+			"hbm:blocks/ct/glass_trinitite_ct"
 		]
 	}
 }
